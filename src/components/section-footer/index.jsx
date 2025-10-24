@@ -1,7 +1,5 @@
-import PropTypes, { func } from 'prop-types'
 import React, { memo } from 'react'
 import { FooterWrapper } from './style'
-import IconMoreArrow from '@/asserts/svg/icon_more_arrow'
 import { useNavigate } from 'react-router-dom'
 
 const SectionFooter = memo((props) => {

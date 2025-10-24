@@ -19,9 +19,8 @@ const EntireRooms = memo((props) => {
   const dispatch = useDispatch()
   const itemClickHandle = useCallback((item) => {
     dispatch(changeDetailInfoAction(item))
-    // console.log(item)
     navigate('/detail')
-  }, [])
+  }, [dispatch, navigate])
 
   return (
     <RoomsWrapper>

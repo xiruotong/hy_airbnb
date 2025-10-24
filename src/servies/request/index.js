@@ -1,5 +1,5 @@
 import axios from "axios";
-import { BASE_URL,TIMEOUT } from "./config";
+import { BASE_URL, TIMEOUT } from "./config";
 
 class HYRequest {
   constructor(baseURL, timeout) {
@@ -28,4 +28,6 @@ class HYRequest {
   }
 }
 
-export default new HYRequest(BASE_URL, TIMEOUT)
+// 修复：先赋值给变量再导出
+const hyRequest = new HYRequest(BASE_URL, TIMEOUT)
+export default hyRequest

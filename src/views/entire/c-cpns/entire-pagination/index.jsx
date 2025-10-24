@@ -1,12 +1,8 @@
-// import PropTypes from 'prop-types'
-
 import Pagination from '@mui/material/Pagination';
 import React, { memo } from 'react'
 import { PaginationWrapper } from './style'
 import { useSelector, useDispatch } from 'react-redux';
-import { current } from '@reduxjs/toolkit';
-import RoomItem from '@/components/room-item';
-import { changeCurrentPageAction, fetchRoomListAction } from '@/store/modules/entire/createActions';
+import { fetchRoomListAction } from '@/store/modules/entire/createActions';
 
 const EntirePagination = memo((props) => {
   const {totalCount, currentPage, roomList} = useSelector((state) => ({

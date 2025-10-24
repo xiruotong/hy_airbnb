@@ -1,4 +1,3 @@
-import PropTypes from 'prop-types'
 import React, { memo, useState } from 'react'
 import { TabWrapper } from './style'
 import classNames from 'classnames'
